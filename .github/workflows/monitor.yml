@@ -1,0 +1,36 @@
+# Checks every link in links.csv once a day, keeps the history in data/,
+# writes data/report.md and opens a GitHub issue when something changes
+# (GitHub emails you about new issues, so you get notified for free).
+#
+# In your own repository you can use the published action instead of "./":
+#   uses: ptcNN/backlink-monitor@v1
+name: Backlink monitor
+
+on:
+  schedule:
+    - cron: '17 6 * * *'   # every day at 06:17 UTC
+  workflow_dispatch: {}      # "Run workflow" button
+  push:
+    branches: [main]
+    paths: [links.csv]       # re-check right after you edit your list
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: backlink-monitor
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ./
+        with:
+          links: links.csv
+          # Set a repository variable BACKLINK_MONITOR_LANG=tr for Turkish reports.
+          lang: ${{ vars.BACKLINK_MONITOR_LANG || 'en' }}
