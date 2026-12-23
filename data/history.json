@@ -6,7 +6,7 @@
       "target": "backlinkajans.com",
       "firstSeen": "2026-11-30T22:17:35.023Z",
       "lastKnown": {
-        "at": "2026-12-22T13:55:20.312Z",
+        "at": "2026-12-23T13:41:13.234Z",
         "health": "ok",
         "http": 200,
         "link": "dofollow",
@@ -14,7 +14,7 @@
         "noindex": false,
         "canonical": "same"
       },
-      "lastOkAt": "2026-12-22T13:55:20.312Z",
+      "lastOkAt": "2026-12-23T13:41:13.234Z",
       "runs": [
         {
           "at": "2026-11-30T22:17:35.023Z",
@@ -231,9 +231,18 @@
           "anchor": "backlinkajans.com",
           "noindex": false,
           "canonical": "same"
+        },
+        {
+          "at": "2026-12-23T13:41:13.234Z",
+          "health": "ok",
+          "http": 200,
+          "link": "dofollow",
+          "anchor": "backlinkajans.com",
+          "noindex": false,
+          "canonical": "same"
         }
       ],
-      "lastCheckedAt": "2026-12-22T13:55:20.312Z",
+      "lastCheckedAt": "2026-12-23T13:41:13.234Z",
       "unreadableStreak": 0
     },
     "https://en.wikipedia.org/wiki/Node.js|nodejs.org": {
@@ -241,7 +250,7 @@
       "target": "nodejs.org",
       "firstSeen": "2026-11-30T22:17:34.495Z",
       "lastKnown": {
-        "at": "2026-12-22T13:55:19.734Z",
+        "at": "2026-12-23T13:41:12.684Z",
         "health": "ok",
         "http": 200,
         "link": "nofollow",
@@ -249,7 +258,7 @@
         "noindex": false,
         "canonical": "same"
       },
-      "lastOkAt": "2026-12-22T13:55:19.734Z",
+      "lastOkAt": "2026-12-23T13:41:12.684Z",
       "runs": [
         {
           "at": "2026-11-30T22:17:34.495Z",
@@ -466,11 +475,20 @@
           "anchor": "Official website",
           "noindex": false,
           "canonical": "same"
+        },
+        {
+          "at": "2026-12-23T13:41:12.684Z",
+          "health": "ok",
+          "http": 200,
+          "link": "nofollow",
+          "anchor": "Official website",
+          "noindex": false,
+          "canonical": "same"
         }
       ],
-      "lastCheckedAt": "2026-12-22T13:55:19.734Z",
+      "lastCheckedAt": "2026-12-23T13:41:12.684Z",
       "unreadableStreak": 0
     }
   },
-  "updatedAt": "2026-12-22T13:55:20.815Z"
+  "updatedAt": "2026-12-23T13:41:13.738Z"
 }
